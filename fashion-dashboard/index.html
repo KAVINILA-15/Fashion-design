@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Fashion Design Intelligence System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-accent">A</span>URA
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-item active" data-design="0">
+                    <span class="nav-icon">01</span>
+                    Neo-Khadi Navigator
+                </button>
+                <button class="nav-item" data-design="1">
+                    <span class="nav-icon">02</span>
+                    Metallic Petal Wrap
+                </button>
+                <button class="nav-item" data-design="2">
+                    <span class="nav-icon">03</span>
+                    Zen-Chikan Blazer
+                </button>
+                <button class="nav-item" data-design="3">
+                    <span class="nav-icon">04</span>
+                    Cyber-Bandhani
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <p>Fashion Intelligence System v1.0</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+            <header class="top-bar">
+                <h1 id="design-title">Neo-Khadi Urban Navigator</h1>
+                <div class="budget-toggle">
+                    <button class="budget-btn" data-budget="low">Low</button>
+                    <button class="budget-btn active" data-budget="medium">Medium</button>
+                    <button class="budget-btn" data-budget="high">High</button>
+                </div>
+            </header>
+
+            <section class="design-viewer">
+                <div class="visual-panel">
+                    <div class="image-wrapper">
+                        <img id="design-image" src="" alt="Design Preview">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+
+                <div class="info-panel">
+                    <div class="description-card glass">
+                        <h3>Concept Description</h3>
+                        <p id="design-description">An oversized, utility-focused ensemble. Features a boxy "Safari Kurta" jacket with asymmetrical pockets and multi-strap detailing.</p>
+                    </div>
+
+                    <div class="grid-stats">
+                        <div class="stat-card glass">
+                            <label>Fabric</label>
+                            <span id="stat-fabric">Handspun Khadi-Denim</span>
+                        </div>
+                        <div class="stat-card glass">
+                            <label>Target Audience</label>
+                            <span id="stat-audience">Gen Z, 18-32</span>
+                        </div>
+                        <div class="stat-card glass">
+                            <label>Production Cost</label>
+                            <span id="stat-cost">Medium</span>
+                        </div>
+                        <div class="stat-card glass">
+                            <label>Season</label>
+                            <span id="stat-season">All-Season</span>
+                        </div>
+                    </div>
+
+                    <div class="usp-card glass">
+                        <h3>Unique Selling Point</h3>
+                        <p id="design-usp">Transforms traditional handloom into a futuristic techwear aesthetic.</p>
+                    </div>
+
+                    <div class="variation-card glass">
+                        <h3>Budget Variation: <span id="budget-label" class="accent-text">Medium</span></h3>
+                        <p id="budget-description">Genuine handloom Khadi-cotton. Laser-cut utility pockets. Reinforced stitching and designer hardware.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
