@@ -43,10 +43,13 @@
         <main class="content">
             <header class="top-bar">
                 <h1 id="design-title">Neo-Khadi Urban Navigator</h1>
-                <div class="budget-toggle">
-                    <button class="budget-btn" data-budget="low">Low</button>
-                    <button class="budget-btn active" data-budget="medium">Medium</button>
-                    <button class="budget-btn" data-budget="high">High</button>
+                <div class="header-actions">
+                    <div class="budget-toggle">
+                        <button class="budget-btn" data-budget="low">Low</button>
+                        <button class="budget-btn active" data-budget="medium">Medium</button>
+                        <button class="budget-btn" data-budget="high">High</button>
+                    </div>
+                    <button id="save-btn" class="save-btn">Save Changes</button>
                 </div>
             </header>
 
@@ -61,36 +64,36 @@
                 <div class="info-panel">
                     <div class="description-card glass">
                         <h3>Concept Description</h3>
-                        <p id="design-description">An oversized, utility-focused ensemble. Features a boxy "Safari Kurta" jacket with asymmetrical pockets and multi-strap detailing.</p>
+                        <textarea id="design-description" class="edit-field"></textarea>
                     </div>
 
                     <div class="grid-stats">
                         <div class="stat-card glass">
                             <label>Fabric</label>
-                            <span id="stat-fabric">Handspun Khadi-Denim</span>
+                            <input type="text" id="stat-fabric" class="edit-field">
                         </div>
                         <div class="stat-card glass">
                             <label>Target Audience</label>
-                            <span id="stat-audience">Gen Z, 18-32</span>
+                            <input type="text" id="stat-audience" class="edit-field">
                         </div>
                         <div class="stat-card glass">
                             <label>Production Cost</label>
-                            <span id="stat-cost">Medium</span>
+                            <input type="text" id="stat-cost" class="edit-field">
                         </div>
                         <div class="stat-card glass">
                             <label>Season</label>
-                            <span id="stat-season">All-Season</span>
+                            <input type="text" id="stat-season" class="edit-field">
                         </div>
                     </div>
 
                     <div class="usp-card glass">
                         <h3>Unique Selling Point</h3>
-                        <p id="design-usp">Transforms traditional handloom into a futuristic techwear aesthetic.</p>
+                        <textarea id="design-usp" class="edit-field"></textarea>
                     </div>
 
                     <div class="variation-card glass">
                         <h3>Budget Variation: <span id="budget-label" class="accent-text">Medium</span></h3>
-                        <p id="budget-description">Genuine handloom Khadi-cotton. Laser-cut utility pockets. Reinforced stitching and designer hardware.</p>
+                        <textarea id="budget-description" class="edit-field"></textarea>
                     </div>
                 </div>
             </section>
